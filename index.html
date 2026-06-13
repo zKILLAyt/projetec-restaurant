@@ -3,119 +3,538 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gusta Burguer</title>
+    <meta
+      name="description"
+      content="Gusta Burguer: hambúrgueres artesanais inspirados no universo anime, combos e pedidos online."
+    />
+    <meta name="theme-color" content="#0b0908" />
+    <title>Gusta Burguer | Hambúrgueres Lendários</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <header>
-      <nav class="navbar container">
-        <h1 class="logo">🍔 Gusta Burguer</h1>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+      <nav class="navbar container" aria-label="Navegação principal">
+        <a class="logo" href="#home" aria-label="Gusta Burguer - início">
+          <span class="logo-mark"><i class="fa-solid fa-burger"></i></span>
+          <span>Gusta <strong>Burguer</strong></span>
+        </a>
 
         <ul class="nav-links" id="navLinks">
           <li><a href="#home">Início</a></li>
           <li><a href="#menu">Cardápio</a></li>
-          <li><a href="#about">Sobre</a></li>
+          <li><a href="#about">Nossa história</a></li>
+          <li><a href="#reviews">Avaliações</a></li>
           <li><a href="#contact">Contato</a></li>
         </ul>
 
-        <div class="menu-toggle" id="menuToggle">☰</div>
+        <div class="nav-actions">
+          <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Abrir carrinho">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-label">Meu pedido</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </nav>
     </header>
 
-    <section class="hero" id="home">
-      <div class="overlay"></div>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-accent hero-accent-one" aria-hidden="true"></div>
+        <div class="hero-accent hero-accent-two" aria-hidden="true"></div>
 
-      <div class="hero-content container">
-        <h2>O sabor mais poderoso do universo anime</h2>
-        <p>
-          Hambúrgueres artesanais inspirados nos animes mais épicos. Uma
-          experiência digna de protagonista.
-        </p>
+        <div class="hero-content container">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <i class="fa-solid fa-fire"></i>
+              Sabor em modo lendário
+            </span>
 
-        <a href="#menu" class="btn">Ver Cardápio</a>
-      </div>
-    </section>
+            <h1>
+              O hambúrguer que desperta
+              <span>seu lado protagonista.</span>
+            </h1>
 
-    <section class="menu-section container" id="menu">
-      <div class="section-title">
-        <h2>Nosso Cardápio</h2>
-        <p>Escolha seu hambúrguer lendário.</p>
-      </div>
+            <p>
+              Blends artesanais, ingredientes selecionados e receitas inspiradas
+              nos universos mais épicos. Monte seu pedido e receba onde estiver.
+            </p>
 
-      <div class="cards">
-        <div class="card">
-          <h3>Akatsuki Burger</h3>
-          <p>
-            Blend artesanal, cheddar duplo, bacon crocante e molho especial.
-          </p>
-          <span>R$ 34,90</span>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary">
+                Explorar cardápio
+                <i class="fa-solid fa-arrow-down"></i>
+              </a>
+              <button class="btn btn-ghost" id="heroCartButton" type="button">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Montar pedido
+              </button>
+            </div>
+
+            <div class="hero-metrics">
+              <div>
+                <strong>4.9</strong>
+                <span><i class="fa-solid fa-star"></i> avaliação média</span>
+              </div>
+              <div>
+                <strong>30 min</strong>
+                <span>tempo médio</span>
+              </div>
+              <div>
+                <strong>100%</strong>
+                <span>blend artesanal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-product">
+            <span class="product-badge">Mais pedido</span>
+            <div class="hero-product-image">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=85&w=900&auto=format&fit=crop"
+                alt="Hambúrguer artesanal com queijo e bacon"
+              />
+            </div>
+            <div class="hero-product-info">
+              <div>
+                <span>Akatsuki Burger</span>
+                <strong>R$ 34,90</strong>
+              </div>
+              <button class="quick-add" type="button" data-quick-add="akatsuki">
+                <i class="fa-solid fa-plus"></i>
+                Adicionar
+              </button>
+            </div>
+          </div>
         </div>
 
-        <div class="card">
-          <h3>Super Saiyajin Bacon</h3>
-          <p>Hambúrguer de 180g com onion rings, cheddar e bacon explosivo.</p>
-          <span>R$ 39,90</span>
+        <a class="scroll-hint" href="#benefits" aria-label="Rolar para baixo">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="benefits" id="benefits">
+        <div class="container benefits-grid">
+          <article>
+            <i class="fa-solid fa-fire-burner"></i>
+            <div>
+              <strong>Feito na hora</strong>
+              <span>Nada fica esperando por você</span>
+            </div>
+          </article>
+          <article>
+            <i class="fa-solid fa-motorcycle"></i>
+            <div>
+              <strong>Entrega rápida</strong>
+              <span>Seu pedido quente e no tempo certo</span>
+            </div>
+          </article>
+          <article>
+            <i class="fa-solid fa-leaf"></i>
+            <div>
+              <strong>Ingredientes frescos</strong>
+              <span>Qualidade em cada camada</span>
+            </div>
+          </article>
+          <article>
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <strong>Pedido fácil</strong>
+              <span>Finalize direto pelo WhatsApp</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Escolha seu próximo favorito</span>
+              <h2>Cardápio <em>lendário</em></h2>
+            </div>
+            <p>
+              Dos clássicos aos combos completos. Escolha, personalize e adicione
+              ao seu pedido.
+            </p>
+          </div>
+
+          <div class="menu-toolbar">
+            <div class="menu-filters" id="menuFilters" role="tablist" aria-label="Categorias">
+              <button class="filter-btn active" type="button" data-category="all">Todos</button>
+              <button class="filter-btn" type="button" data-category="burgers">Burgers</button>
+              <button class="filter-btn" type="button" data-category="combos">Combos</button>
+              <button class="filter-btn" type="button" data-category="drinks">Bebidas</button>
+              <button class="filter-btn" type="button" data-category="desserts">Sobremesas</button>
+            </div>
+
+            <label class="menu-search">
+              <span class="sr-only">Buscar no cardápio</span>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input id="menuSearch" type="search" placeholder="Buscar item..." />
+            </label>
+          </div>
+
+          <div class="cards" id="menuGrid"></div>
+          <p class="empty-menu" id="emptyMenu" hidden>Nenhum item encontrado nessa busca.</p>
+        </div>
+      </section>
+
+      <section class="featured-combo section">
+        <div class="container combo-layout">
+          <div class="combo-image">
+            <img
+              src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=85&w=1200&auto=format&fit=crop"
+              alt="Combo com hambúrguer, batatas e bebida"
+              loading="lazy"
+            />
+            <span>Economize R$ 12</span>
+          </div>
+
+          <div class="combo-copy">
+            <span class="eyebrow">Combo da semana</span>
+            <h2>Modo <em>Super Saiyajin</em></h2>
+            <p>
+              Super Saiyajin Bacon, batata crocante com cheddar e refrigerante.
+              Energia suficiente para encarar qualquer saga.
+            </p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Burger artesanal de 180g</li>
+              <li><i class="fa-solid fa-check"></i> Batata média com cheddar</li>
+              <li><i class="fa-solid fa-check"></i> Bebida de 350ml</li>
+            </ul>
+            <div class="combo-price">
+              <div>
+                <del>R$ 61,70</del>
+                <strong>R$ 49,70</strong>
+              </div>
+              <button class="btn btn-primary" type="button" data-quick-add="saiyajin-combo">
+                Quero esse combo
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-layout">
+          <div class="about-gallery">
+            <img
+              class="about-main-image"
+              src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=85&w=1000&auto=format&fit=crop"
+              alt="Interior moderno de hamburgueria"
+              loading="lazy"
+            />
+            <div class="about-small-image">
+              <img
+                src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=85&w=700&auto=format&fit=crop"
+                alt="Hambúrguer artesanal"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-stamp">
+              <strong>Desde</strong>
+              <span>2026</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <span class="eyebrow">A origem da nossa jornada</span>
+            <h2>Paixão por burgers.<br /><em>Alma geek.</em></h2>
+            <p>
+              A Gusta Burguer nasceu da união de duas paixões: hambúrgueres
+              artesanais e cultura anime. Criamos receitas autorais para quem
+              acredita que uma boa refeição também pode contar uma história.
+            </p>
+            <p>
+              Cada pedido é preparado na hora, com ingredientes selecionados,
+              combinações marcantes e aquele cuidado digno de episódio final.
+            </p>
+            <div class="about-numbers">
+              <div><strong>8+</strong><span>receitas autorais</span></div>
+              <div><strong>2k+</strong><span>pedidos entregues</span></div>
+              <div><strong>98%</strong><span>clientes satisfeitos</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews section" id="reviews">
+        <div class="container">
+          <div class="section-heading centered">
+            <div>
+              <span class="eyebrow">Quem prova, recomenda</span>
+              <h2>Avaliações dos <em>protagonistas</em></h2>
+            </div>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+              <p>
+                “O Akatsuki Burger chegou perfeito. Bacon crocante, molho muito
+                bom e a embalagem é linda. Virou meu pedido favorito.”
+              </p>
+              <div class="review-author">
+                <span>MF</span>
+                <div><strong>Mariana F.</strong><small>Cliente verificada</small></div>
+              </div>
+            </article>
+
+            <article class="review-card featured-review">
+              <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+              <p>
+                “A temática é incrível, mas o sabor não fica atrás. O combo
+                Saiyajin serve muito bem e chegou rápido. Recomendo demais.”
+              </p>
+              <div class="review-author">
+                <span>RL</span>
+                <div><strong>Rafael L.</strong><small>Cliente verificado</small></div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+              <p>
+                “Gostei de poder personalizar tudo pelo site e mandar o pedido
+                pronto no WhatsApp. Muito prático e bem organizado.”
+              </p>
+              <div class="review-author">
+                <span>CS</span>
+                <div><strong>Camila S.</strong><small>Cliente verificada</small></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-layout">
+          <div class="contact-copy">
+            <span class="eyebrow">Onde a aventura começa</span>
+            <h2>Venha viver essa <em>experiência.</em></h2>
+            <p>
+              Faça seu pedido online ou visite nossa loja. Estamos esperando por
+              você todos os dias.
+            </p>
+
+            <div class="contact-list">
+              <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <span><strong>Navegantes - SC</strong>Consulte nossa área de entrega</span>
+              </div>
+              <div>
+                <i class="fa-solid fa-clock"></i>
+                <span><strong>Todos os dias</strong>18h às 00h</span>
+              </div>
+              <div>
+                <i class="fa-solid fa-phone"></i>
+                <span><strong>(47) 99999-9999</strong>Atendimento via WhatsApp</span>
+              </div>
+            </div>
+
+            <button class="btn btn-whatsapp" id="contactWhatsapp" type="button">
+              <i class="fa-brands fa-whatsapp"></i>
+              Chamar no WhatsApp
+            </button>
+          </div>
+
+          <div class="faq">
+            <h3>Dúvidas frequentes</h3>
+            <div class="faq-list">
+              <details>
+                <summary>Qual é o tempo médio de entrega?<i class="fa-solid fa-plus"></i></summary>
+                <p>O tempo médio é de 30 a 50 minutos, dependendo da região e do movimento.</p>
+              </details>
+              <details>
+                <summary>Quais formas de pagamento?<i class="fa-solid fa-plus"></i></summary>
+                <p>Aceitamos Pix, dinheiro e cartões de crédito ou débito na entrega.</p>
+              </details>
+              <details>
+                <summary>Posso retirar meu pedido?<i class="fa-solid fa-plus"></i></summary>
+                <p>Sim. Selecione retirada ao finalizar e avisaremos quando estiver pronto.</p>
+              </details>
+              <details>
+                <summary>Vocês possuem opção vegetariana?<i class="fa-solid fa-plus"></i></summary>
+                <p>Sim. O Tanjiro Veggie leva burger vegetal e pode ser personalizado.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a class="logo" href="#home">
+            <span class="logo-mark"><i class="fa-solid fa-burger"></i></span>
+            <span>Gusta <strong>Burguer</strong></span>
+          </a>
+          <p>Hambúrgueres artesanais para quem tem fome de aventura.</p>
         </div>
 
-        <div class="card">
-          <h3>Hokage Smash</h3>
-          <p>
-            Smash burger duplo com molho secreto da vila e cebola caramelizada.
-          </p>
-          <span>R$ 29,90</span>
+        <div class="footer-links">
+          <strong>Navegação</strong>
+          <a href="#menu">Cardápio</a>
+          <a href="#about">Nossa história</a>
+          <a href="#reviews">Avaliações</a>
         </div>
 
-        <div class="card">
-          <h3> Moon Burger</h3>
-          <p>Pão brioche preto, queijo empanado e molho barbecue oriental.</p>
-          <span>R$ 42,90</span>
+        <div class="footer-links">
+          <strong>Atendimento</strong>
+          <a href="#contact">Contato</a>
+          <a href="#contact">Área de entrega</a>
+          <a href="#contact">Dúvidas frequentes</a>
+        </div>
+
+        <div class="footer-social">
+          <strong>Siga a Gusta</strong>
+          <div>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="WhatsApp" id="footerWhatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
         </div>
       </div>
-    </section>
 
-    <section class="about" id="about">
-      <div class="container about-content">
-        <div>
-          <h2>Sobre a Gusta Burguer</h2>
-
-          <p>
-            A Gusta Burguer nasceu da paixão por animes e hambúrgueres
-            artesanais. Criamos um ambiente moderno, divertido e cheio de
-            referências para os fãs da cultura geek.
-          </p>
-
-          <p>
-            Cada hambúrguer é preparado com ingredientes selecionados para
-            entregar uma experiência única.
-          </p>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2026 Gusta Burguer. Todos os direitos reservados.</p>
+          <a href="#home">Voltar ao topo <i class="fa-solid fa-arrow-up"></i></a>
         </div>
       </div>
-    </section>
-
-    <section class="contact container" id="contact">
-      <div class="section-title">
-        <h2>Contato</h2>
-        <p>Faça seu pedido agora mesmo.</p>
-      </div>
-
-      <div class="contact-box">
-        <p>📍 Navegantes - SC</p>
-        <p>📞 (47) 99999-9999</p>
-        <p>🕒 Todos os dias — 18h às 00h</p>
-      </div>
-    </section>
-
-    <footer>
-      <p>© 2026 Gusta Burguer — Todos os direitos reservados.</p>
     </footer>
+
+    <button class="floating-whatsapp" id="floatingWhatsapp" type="button" aria-label="Chamar no WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrinho de compras">
+      <div class="cart-header">
+        <div>
+          <span>Seu pedido</span>
+          <h2>Carrinho</h2>
+        </div>
+        <button class="icon-button" id="closeCart" type="button" aria-label="Fechar carrinho">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-empty" id="cartEmpty">
+        <span><i class="fa-solid fa-bag-shopping"></i></span>
+        <h3>Seu carrinho está vazio</h3>
+        <p>Escolha um item lendário no cardápio para começar.</p>
+        <button class="btn btn-primary" id="emptyCartButton" type="button">Ver cardápio</button>
+      </div>
+
+      <div class="cart-summary" id="cartSummary">
+        <label class="delivery-select">
+          <span>Como deseja receber?</span>
+          <select id="deliveryType">
+            <option value="delivery">Entrega</option>
+            <option value="pickup">Retirada no local</option>
+          </select>
+        </label>
+
+        <div class="summary-line"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+        <div class="summary-line"><span>Entrega</span><strong id="deliveryFee">R$ 6,00</strong></div>
+        <div class="summary-line total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+
+        <button class="btn btn-whatsapp checkout-button" id="checkoutButton" type="button">
+          <i class="fa-brands fa-whatsapp"></i>
+          Finalizar pelo WhatsApp
+        </button>
+        <small>Você poderá confirmar endereço e pagamento no WhatsApp.</small>
+      </div>
+    </aside>
+
+    <div class="product-modal" id="productModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+        <button class="icon-button modal-close" type="button" data-close-modal aria-label="Fechar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-product-image">
+          <img id="modalProductImage" src="" alt="" />
+        </div>
+
+        <form class="modal-form" id="customizeForm">
+          <span class="eyebrow">Personalize seu pedido</span>
+          <h2 id="modalProductName"></h2>
+          <p id="modalProductDescription"></p>
+
+          <fieldset id="meatPointField">
+            <legend>Ponto da carne</legend>
+            <div class="option-grid">
+              <label><input type="radio" name="meatPoint" value="Ao ponto" checked /><span>Ao ponto</span></label>
+              <label><input type="radio" name="meatPoint" value="Bem passada" /><span>Bem passada</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset id="extrasField">
+            <legend>Adicionais</legend>
+            <div class="extra-options" id="extraOptions"></div>
+          </fieldset>
+
+          <label class="notes-field">
+            <span>Observações</span>
+            <textarea id="itemNotes" rows="3" placeholder="Ex.: sem cebola, molho separado..."></textarea>
+          </label>
+
+          <div class="modal-footer">
+            <div class="quantity-control">
+              <button type="button" id="decreaseModalQuantity" aria-label="Diminuir quantidade">−</button>
+              <span id="modalQuantity">1</span>
+              <button type="button" id="increaseModalQuantity" aria-label="Aumentar quantidade">+</button>
+            </div>
+            <button class="btn btn-primary modal-add-button" type="submit">
+              Adicionar
+              <strong id="modalTotal"></strong>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <i class="fa-solid fa-circle-check"></i>
+      <span>Item adicionado ao carrinho</span>
+    </div>
 
     <script src="script.js"></script>
   </body>
