@@ -1,84 +1,18 @@
-<<<<<<< HEAD
-Restaurant Website
+<div align="center">
 
-Um website moderno e responsivo para restaurantes, desenvolvido com foco em design elegante, experiência do usuário e navegação intuitiva.
-
-Demo Online
-
-Acesse o projeto online:
-
-https://zkillayt.github.io/projetec-restaurant/
-
-Sobre o Projeto
-
-O Restaurant Website foi desenvolvido para apresentar restaurantes de forma moderna e profissional, permitindo destacar pratos, ambiente, serviços e informações de contato em uma interface limpa e agradável.
-
-O projeto foi pensado para oferecer uma experiência fluida tanto em dispositivos móveis quanto em desktops.
-
-Funcionalidades
-Landing Page moderna
-Sessão “Sobre”
-Cardápio interativo
-Pratos em destaque
-Navegação suave
-Layout responsivo
-Design moderno e minimalista
-Interface amigável
-Estrutura organizada
-Tecnologias Utilizadas
-HTML5
-CSS3
-JavaScript
-Responsividade Mobile First
-
-
-Como Executar o Projeto
-Clone o repositório
-git clone https://github.com/zKILLAyt/projetec-restaurant.git
-Entre na pasta do projeto
-cd projetec-restaurant
-Execute o projeto
-
-Abra o arquivo index.html no navegador.
-
-Estrutura do Projeto
-projetec-restaurant/
-│
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-├── css/
-│   └── style.css
-│
-├── js/
-│   └── script.js
-│
-├── index.html
-└── README.md
-
-Objetivo do Projeto
-
-Este projeto foi desenvolvido para praticar:
-
-Desenvolvimento Front-End
-Responsividade
-Estruturação de layouts modernos
-UI/UX
-Organização de projetos web
-Design para restaurantes
-
-Desenvolvido por Gustavo Gomes.
-
-Redes
-GitHub: https://github.com/zKILLAyt
-Licença
-
-Este projeto está sob a licença MIT.
-
-Você pode utilizar este projeto para estudos, inspiração e melhorias pessoais.
-=======
 # Gusta Burguer
+
+**Cardápio digital e experiência de pedidos**
+
+HTML · CSS · JavaScript
+
+[![Saturno](https://img.shields.io/badge/SATURNO-Portfolio-74569B?style=flat-square)](https://gustavogomes.dev.br)
+
+</div>
+
+---
+
+[Demonstração online](https://zkillayt.github.io/projetec-restaurant/)
 
 Site responsivo de uma hamburgueria temática, desenvolvido com HTML, CSS e
 JavaScript puro. O projeto simula uma experiência completa de pedido, desde a
@@ -122,4 +56,8 @@ const WHATSAPP_NUMBER = "5547999999999";
 
 Os dados de endereço, telefone, avaliações e métricas são demonstrativos e
 devem ser substituídos pelas informações reais antes da publicação comercial.
->>>>>>> d76bdce (Att Visual - Implemento Nv funções - Implemento Pedido Whats)
+
+
+---
+
+[Perfil do desenvolvedor](https://github.com/zKILLAyt) · [Portfólio](https://gustavogomes.dev.br)
